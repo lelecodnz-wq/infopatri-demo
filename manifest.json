@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-09T12:43:04.416Z",
+  "builtAt": "2026-12-09T12:55:57.077Z",
   "hosting": "github-pages",
   "features": {
     "maps": false
@@ -42,14 +42,14 @@
       "sha256": "03757046fb653aade4d4f8dda8dcd1c7d30bfba502f717018fc17fd996229425"
     },
     {
+      "path": "assets/app-CeB4DXNe.js",
+      "bytes": 2868818,
+      "sha256": "6f3ca22b8eb5eeefe1136d3f565458da512eb2f6d765afc99c26de7085c97fd2"
+    },
+    {
       "path": "assets/app-Dyiclocs.css",
       "bytes": 188289,
       "sha256": "a2b05532c6c97d4d3fef4d3f0642eb1c0b30a7b75ce63e734c7f4a93c61757a8"
-    },
-    {
-      "path": "assets/app-zVLze3_G.js",
-      "bytes": 2867971,
-      "sha256": "e3a7b8ac1919c85b244a597914202a0d765b208a7e2e211290a9d6e671e6d2d8"
     },
     {
       "path": "assets/apuracao-Z2Ndy9Yl.css",
@@ -264,7 +264,7 @@
     {
       "path": "index.html",
       "bytes": 4838,
-      "sha256": "4c1075b9f2f686d192477b9d7cba400594accda11b93b39b52911c82ecfe7773"
+      "sha256": "1d1a4e78f973096076c953bac11b2dbdc05d4f159076f55b945267c10eb655fc"
     },
     {
       "path": "share.html",
