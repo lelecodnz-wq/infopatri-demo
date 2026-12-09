@@ -5,6 +5,14 @@ Official SVG geometry is embedded in the shared `src/js/chartToolbar.js` with `f
 
 Source repository: https://github.com/google/material-design-icons
 
+Camadas (10/11/2026): `layers_fill1.svg` e `filter_alt_fill1.svg` seguem a fonte oficial `symbols/web/<nome>/materialsymbolsoutlined/<nome>_fill1_24px.svg`, Material Symbols FILL=1, Apache 2.0. Geometria preservada; preenchimento local adaptado à cor do controle, sem requisições externas.
+
+Os atalhos de Camadas usam `new_window` (Cargo), `linked_services` (Entidades vinculadas), `groups` (Colegiado) e `article` (Caixa de informações) da mesma fonte FILL=1. A barra usa um cinza comum aos quatro atalhos e ao `filter_alt`.
+
+A toolbar do Organograma usa `lan`, `graph_4`, `people_size_decrease`, `height`, `undo`, `redo` e `delete_sweep` da mesma fonte FILL=1. O controle horizontal/vertical usa o SVG local `assets/icons/rotacao.svg`, orientado pelo componente compartilhado entre os editores.
+
+Organograma (10/11/2026): `account_tree_fill1.svg`, `hub_fill1.svg`, `screen_rotation_alt_fill1.svg` e `width_fill1.svg` são os SVGs oficiais `symbols/web/<nome>/materialsymbolsoutlined/<nome>_fill1_24px.svg`. Licença Apache 2.0; geometria preservada. O adaptador da toolbar orienta account_tree em 90° para uma árvore vertical. Os SVGs são incorporados ao build para uso offline e herdam a cor do controle.
+
 - `tune_fill1.svg`: Google Material Icons Filled `tune`, geometria local de 24px, preenchimento inativo PATRI `#a6a6a6`; usado no rail de Configurações.
 
 - `palette_fill1.svg`: official `symbols/web/palette/materialsymbolsoutlined/palette_fill1_24px.svg`, Material Symbols FILL=1. Geometry unchanged; local inactive fill is PATRI gray `#a6a6a6`.
